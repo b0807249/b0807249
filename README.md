@@ -1,26 +1,47 @@
-# Jacky Huang
+<p align="center">
+  <img src="./assets/profile-hero.svg" alt="Jacky Huang — Gastroenterology, evidence, and practical AI" width="100%" />
+</p>
 
-Gastroenterology fellow and clinician-builder working on AI-assisted
-endoscopy workflows, evidence synthesis, and practical medical tools.
+<p align="center">
+  <a href="https://jackyhuangmd.com/"><strong>Website</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://tools.jackyhuangmd.com/"><strong>Clinical tools</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://orcid.org/0000-0002-8682-1322"><strong>Publications</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/poyu-huang-md/"><strong>LinkedIn</strong></a>
+</p>
 
-I build focused systems for real clinical and research workflows—especially
-tools that reduce repetitive work, make complex rules easier to apply, and
-keep AI in a clearly bounded role.
+I am a gastroenterology fellow and clinician-builder. I build focused systems
+for clinical and research workflows—tools that reduce repetitive work, make
+complex rules easier to apply, and keep AI in a clearly bounded role.
 
-Most production repositories are private because they support active clinical,
-research, or deployment workflows. This profile highlights selected public
-tools and professional work.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-map-dark.svg" />
+    <img src="./assets/focus-map.svg" alt="Focus areas: clinical tools, evidence workflows, and AI utilities" width="100%" />
+  </picture>
+</p>
 
-## Focus
+## Selected work
 
-- Endoscopy workflow design
-- Systematic reviews, meta-analysis, and evidence synthesis
-- Clinical workflow and rule-checking tools
-- Research and knowledge-work automation
+### NHI HBV therapy eligibility checker
 
-## Links
+A focused clinical tool that turns Taiwan NHI hepatitis B reimbursement rules
+into a transparent, step-by-step eligibility check.
 
-- [Personal website](https://jackyhuangmd.com/)
-- [Clinical tools](https://tools.jackyhuangmd.com/)
-- [Publications](https://orcid.org/0000-0002-8682-1322)
-- [LinkedIn](https://www.linkedin.com/in/poyu-huang-md/)
+**[Open the live tool →](https://tools.jackyhuangmd.com/nhi-hbv)**
+
+> More selected open-source work will be added here after privacy, licensing,
+> and repository-history review.
+
+## How I build
+
+- **Clinical context first** — start from a real workflow, not a generic AI demo.
+- **Evidence you can inspect** — make rules, sources, and uncertainty visible.
+- **Bounded automation** — use AI where it helps, with explicit human checkpoints.
+- **Privacy by design** — keep sensitive clinical and research material out of public code.
+
+Most production repositories remain private because they support active
+clinical, research, or deployment workflows. Public repositories here are
+selected demonstrations, not a complete inventory of my work.
