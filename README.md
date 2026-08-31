@@ -1,16 +1,26 @@
-## Hi there 👋
+# Jacky Huang
 
-<!--
-**b0807249/b0807249** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Gastroenterology fellow and clinician-builder working on AI-assisted
+endoscopy workflows, evidence synthesis, and practical medical tools.
 
-Here are some ideas to get you started:
+I build focused systems for real clinical and research workflows—especially
+tools that reduce repetitive work, make complex rules easier to apply, and
+keep AI in a clearly bounded role.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most production repositories are private because they support active clinical,
+research, or deployment workflows. This profile highlights selected public
+tools and professional work.
+
+## Focus
+
+- Endoscopy workflow design
+- Systematic reviews, meta-analysis, and evidence synthesis
+- Clinical workflow and rule-checking tools
+- Research and knowledge-work automation
+
+## Links
+
+- [Personal website](https://jackyhuangmd.com/)
+- [Clinical tools](https://tools.jackyhuangmd.com/)
+- [Publications](https://orcid.org/0000-0002-8682-1322)
+- [LinkedIn](https://www.linkedin.com/in/poyu-huang-md/)
