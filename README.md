@@ -25,15 +25,21 @@ complex rules easier to apply, and keep AI in a clearly bounded role.
 
 ## Selected work
 
-### NHI HBV therapy eligibility checker
-
-A focused clinical tool that turns Taiwan NHI hepatitis B reimbursement rules
-into a transparent, step-by-step eligibility check.
-
-**[Open the live tool →](https://tools.jackyhuangmd.com/nhi-hbv)**
-
-> More selected open-source work will be added here after privacy, licensing,
-> and repository-history review.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>NHI HBV therapy eligibility checker</h3>
+      <p>A focused clinical tool that turns Taiwan NHI hepatitis B reimbursement rules into a transparent, step-by-step eligibility check.</p>
+      <p><strong><a href="https://tools.jackyhuangmd.com/nhi-hbv">Open the live tool →</a></strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>GPT&amp;Grok Exporter Local</h3>
+      <p>A local-only Chrome extension that scans the active ChatGPT or Grok conversation from top to bottom and exports portable Markdown—without a backend, analytics, or API keys.</p>
+      <p><strong><a href="https://github.com/b0807249/gpt-exporter-local">View the source →</a></strong></p>
+      <p><a href="https://github.com/b0807249/gpt-exporter-local/actions/workflows/ci.yml"><img src="https://github.com/b0807249/gpt-exporter-local/actions/workflows/ci.yml/badge.svg" alt="GPT&amp;Grok Exporter Local CI" /></a></p>
+    </td>
+  </tr>
+</table>
 
 ## How I build
 
