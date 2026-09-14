@@ -33,10 +33,10 @@ complex rules easier to apply, and keep AI in a clearly bounded role.
       <p><strong><a href="https://tools.jackyhuangmd.com/nhi-hbv">Open the live tool →</a></strong></p>
     </td>
     <td width="50%" valign="top">
-      <h3>GPT&amp;Grok Exporter Local</h3>
-      <p>A local-only Chrome extension that scans the active ChatGPT or Grok conversation from top to bottom and exports portable Markdown—without a backend, analytics, or API keys.</p>
+      <h3>LLM Exporter Local</h3>
+      <p>A local-only Chrome extension that scans the active ChatGPT, Grok, Claude, or Gemini webpage conversation from top to bottom and exports portable Markdown—without a backend, analytics, or API keys.</p>
       <p><strong><a href="https://github.com/b0807249/gpt-exporter-local">View the source →</a></strong></p>
-      <p><a href="https://github.com/b0807249/gpt-exporter-local/actions/workflows/ci.yml"><img src="https://github.com/b0807249/gpt-exporter-local/actions/workflows/ci.yml/badge.svg" alt="GPT&amp;Grok Exporter Local CI" /></a></p>
+      <p><a href="https://github.com/b0807249/gpt-exporter-local/actions/workflows/ci.yml"><img src="https://github.com/b0807249/gpt-exporter-local/actions/workflows/ci.yml/badge.svg" alt="LLM Exporter Local CI" /></a></p>
     </td>
   </tr>
 </table>
