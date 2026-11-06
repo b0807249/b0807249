@@ -5,16 +5,20 @@
 <p align="center">
   <a href="https://jackyhuangmd.com/"><strong>Website</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://tools.jackyhuangmd.com/"><strong>Clinical tools</strong></a>
+  <a href="https://tools.jackyhuangmd.com/"><strong>Tools</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://orcid.org/0000-0002-8682-1322"><strong>Publications</strong></a>
+  <a href="https://lab.jackyhuangmd.com/"><strong>Writing</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://orcid.org/0000-0002-8682-1322"><strong>Research</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/poyu-huang-md/"><strong>LinkedIn</strong></a>
 </p>
 
-I am a gastroenterology fellow and clinician-builder. I build focused systems
-for clinical and research workflows—tools that reduce repetitive work, make
-complex rules easier to apply, and keep AI in a clearly bounded role.
+I’m Jacky, a gastroenterology fellow and clinician-builder. I work in gastroenterology and endoscopy, conduct evidence synthesis, and use AI to build tools for everyday clinical and research tasks.
+
+Here you’ll find tools you can use, research you can read, and notes on how I build and check my work.
+
+我是 Jacky，腸胃科醫師。我把臨床與研究中反覆遇到的問題做成工具，也分享實作與查核的方法。
 
 <p align="center">
   <picture>
@@ -23,23 +27,33 @@ complex rules easier to apply, and keep AI in a clearly bounded role.
   </picture>
 </p>
 
-## Selected work
+## Selected tools
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>NHI HBV therapy eligibility checker</h3>
-      <p>A focused clinical tool that turns Taiwan NHI hepatitis B reimbursement rules into a transparent, step-by-step eligibility check.</p>
-      <p><strong><a href="https://tools.jackyhuangmd.com/nhi-hbv">Open the live tool →</a></strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>LLM Exporter Local</h3>
-      <p>A local-only Chrome extension that scans the active ChatGPT, Grok, Claude, or Gemini webpage conversation from top to bottom and exports portable Markdown—without a backend, analytics, or API keys.</p>
-      <p><strong><a href="https://github.com/b0807249/gpt-exporter-local">View the source →</a></strong></p>
-      <p><a href="https://github.com/b0807249/gpt-exporter-local/actions/workflows/ci.yml"><img src="https://github.com/b0807249/gpt-exporter-local/actions/workflows/ci.yml/badge.svg" alt="LLM Exporter Local CI" /></a></p>
-    </td>
-  </tr>
-</table>
+### LLM Exporter Local
+Save the current ChatGPT, Claude, Gemini, or Grok web conversation as a Markdown file. A Chrome extension that processes the conversation locally in your browser.
+
+[See how it works & install →](https://tools.jackyhuangmd.com/llm-exporter/) · [Source code](https://github.com/b0807249/gpt-exporter-local)
+
+### NHI HBV eligibility checker
+Check a clinical scenario against Taiwan NHI hepatitis B reimbursement rules, with the relevant conditions and sources shown alongside the result.
+
+[Open the tool →](https://tools.jackyhuangmd.com/nhi-hbv) · [Read the build story](https://lab.jackyhuangmd.com/posts/from-pain-to-first-user/)
+
+## Selected research
+
+- [Ultrashort-acting β-blockers in sepsis / septic shock](https://pubmed.ncbi.nlm.nih.gov/41145017/) — Systematic review and trial sequential meta-analysis, *Intensive and Critical Care Nursing*, 2026.
+- [Molnupiravir for COVID-19](https://pubmed.ncbi.nlm.nih.gov/36846901/) — Systematic review and meta-analysis, *Journal of Medical Virology*, 2023.
+- [Melatonin for COVID-19](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2023.1171294/full) — Systematic review and meta-analysis, *Frontiers in Medicine*, 2023.
+
+[All publications →](https://orcid.org/0000-0002-8682-1322)
+
+Research prototype: [Governed Divergence verifier](https://github.com/b0807249/governed-divergence-verifier) — an executable illustration, not an evaluation.
+
+## Writing
+
+- [From a recurring clinical problem to a working tool](https://lab.jackyhuangmd.com/posts/from-pain-to-first-user/)
+- [Checking whether multiple AI opinions are independent](https://lab.jackyhuangmd.com/posts/multi-model-independence/)
+- [Coordinating parallel AI tasks](https://lab.jackyhuangmd.com/posts/codex-multi-task-collaboration/)
 
 ## How I build
 
