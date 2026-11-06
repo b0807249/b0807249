@@ -9,7 +9,7 @@
   &nbsp;·&nbsp;
   <a href="https://lab.jackyhuangmd.com/"><strong>Writing</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://orcid.org/0000-0002-8682-1322"><strong>Research</strong></a>
+  <a href="https://jackyhuangmd.com/#research"><strong>Research</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/poyu-huang-md/"><strong>LinkedIn</strong></a>
 </p>
