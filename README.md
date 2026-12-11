@@ -1,5 +1,11 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" alt="Jacky Huang — Gastroenterology, evidence, and practical AI" width="100%" />
+  <a href="https://jackyhuangmd.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-pixel-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-pixel-light.svg" />
+      <img src="./assets/hero-pixel-light.svg" alt="Jacky Huang — Gastroenterologist and clinician-builder" width="100%" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -14,54 +20,71 @@
   <a href="https://www.linkedin.com/in/poyu-huang-md/"><strong>LinkedIn</strong></a>
 </p>
 
-I’m Jacky, a gastroenterology fellow and clinician-builder. I work in gastroenterology and endoscopy, conduct evidence synthesis, and use AI to build tools for everyday clinical and research tasks.
+Gastroenterologist &amp; clinician-builder. Turning recurring clinical and evidence-synthesis problems into inspectable, local-first tools.<br />
+我是 Jacky，腸胃科醫師。把臨床與研究中反覆遇到的問題，做成能直接使用、查得到依據的工具。
 
-Here you’ll find tools you can use, research you can read, and notes on how I build and check my work.
+## Selected Tools
 
-我是 Jacky，腸胃科醫師。我把臨床與研究中反覆遇到的問題做成工具，也分享實作與查核的方法。
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tools.jackyhuangmd.com/llm-exporter/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/preview-llm-exporter-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/preview-llm-exporter-light.svg" />
+          <img src="./assets/preview-llm-exporter-light.svg" alt="LLM Exporter Local interface preview" width="100%" />
+        </picture>
+      </a>
+      <br /><br />
+      <strong>LLM Exporter Local</strong> &nbsp;<code>v1.3.0</code><br />
+      <sub><code>Chrome MV3</code> · <code>Local DOM</code> · <code>Zero-cloud</code></sub>
+      <p>Export the active ChatGPT, Claude, Gemini, or Grok web conversation as portable Markdown—processed locally in your browser with no backend or API key.</p>
+      <a href="https://tools.jackyhuangmd.com/llm-exporter/"><strong>See how it works &amp; install →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/b0807249/gpt-exporter-local">Source code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tools.jackyhuangmd.com/nhi-hbv">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/preview-nhi-hbv-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/preview-nhi-hbv-light.svg" />
+          <img src="./assets/preview-nhi-hbv-light.svg" alt="NHI HBV Eligibility Checker interface preview" width="100%" />
+        </picture>
+      </a>
+      <br /><br />
+      <strong>NHI HBV Eligibility Checker</strong> &nbsp;<code>Live</code><br />
+      <sub><code>Web App</code> · <code>Taiwan NHI 10.7.3 / 10.7.4</code> · <code>Rule-cited</code></sub>
+      <p>Check a clinical scenario against Taiwan NHI hepatitis B reimbursement rules, with matched clauses and specialty quick routes shown alongside the result.</p>
+      <a href="https://tools.jackyhuangmd.com/nhi-hbv"><strong>Open the tool →</strong></a> &nbsp;·&nbsp; <a href="https://lab.jackyhuangmd.com/posts/from-pain-to-first-user/">Read the build story</a>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-map-dark.svg" />
-    <img src="./assets/focus-map.svg" alt="Focus areas: clinical tools, evidence workflows, and AI utilities" width="100%" />
-  </picture>
-</p>
+## System Map
 
-## Selected tools
+```mermaid
+flowchart LR
+  A1["Clinical Rules"] --> B1["Deterministic Engine + Clause Citations"] --> C1["NHI HBV Checker"]
+  A2["PubMed & SRMA Exports"] --> B2["Exact Dedup + Conflict Isolation"] --> C2["med-info-triage-kit"]
+  A3["Web AI Conversations"] --> B3["Local DOM Parser + Human Checkpoints"] --> C3["LLM Exporter & Verifier"]
+```
 
-### LLM Exporter Local
-Save the current ChatGPT, Claude, Gemini, or Grok web conversation as a Markdown file. A Chrome extension that processes the conversation locally in your browser.
+## Selected Research & Prototypes
 
-[See how it works & install →](https://tools.jackyhuangmd.com/llm-exporter/) · [Source code](https://github.com/b0807249/gpt-exporter-local)
+| Year | Work | Type / Venue |
+|---|---|---|
+| `2026` | [Ultrashort-acting β-blockers in sepsis / septic shock](https://pubmed.ncbi.nlm.nih.gov/41145017/) | SRMA + TSA · *Intensive and Critical Care Nursing* |
+| `2023` | [Molnupiravir for COVID-19](https://pubmed.ncbi.nlm.nih.gov/36846901/) | SRMA · *Journal of Medical Virology* |
+| `2023` | [Melatonin for COVID-19](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2023.1171294/full) | SRMA · *Frontiers in Medicine* |
+| `Demo` | [governed-divergence-verifier](https://github.com/b0807249/governed-divergence-verifier) — executable illustration, not an evaluation | Python 3.12 · stdlib |
+| `Tool` | [med-info-triage-kit](https://github.com/b0807249/med-info-triage-kit) — offline PubMed `.nbib` dedup & conflict triage | Single HTML · Zero-backend |
 
-### NHI HBV eligibility checker
-Check a clinical scenario against Taiwan NHI hepatitis B reimbursement rules, with the relevant conditions and sources shown alongside the result.
-
-[Open the tool →](https://tools.jackyhuangmd.com/nhi-hbv) · [Read the build story](https://lab.jackyhuangmd.com/posts/from-pain-to-first-user/)
-
-## Selected research
-
-- [Ultrashort-acting β-blockers in sepsis / septic shock](https://pubmed.ncbi.nlm.nih.gov/41145017/) — Systematic review and trial sequential meta-analysis, *Intensive and Critical Care Nursing*, 2026.
-- [Molnupiravir for COVID-19](https://pubmed.ncbi.nlm.nih.gov/36846901/) — Systematic review and meta-analysis, *Journal of Medical Virology*, 2023.
-- [Melatonin for COVID-19](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2023.1171294/full) — Systematic review and meta-analysis, *Frontiers in Medicine*, 2023.
-
-[All publications →](https://orcid.org/0000-0002-8682-1322)
-
-Research prototype: [Governed Divergence verifier](https://github.com/b0807249/governed-divergence-verifier) — an executable illustration, not an evaluation.
+[All publications on ORCID →](https://orcid.org/0000-0002-8682-1322)
 
 ## Writing
 
-- [From a recurring clinical problem to a working tool](https://lab.jackyhuangmd.com/posts/from-pain-to-first-user/)
-- [Checking whether multiple AI opinions are independent](https://lab.jackyhuangmd.com/posts/multi-model-independence/)
-- [Coordinating parallel AI tasks](https://lab.jackyhuangmd.com/posts/codex-multi-task-collaboration/)
+- [From a recurring clinical problem to a working tool](https://lab.jackyhuangmd.com/posts/from-pain-to-first-user/) — NHI HBV build log
+- [Checking whether multiple AI opinions are independent](https://lab.jackyhuangmd.com/posts/multi-model-independence/) — verification patterns
+- [Coordinating parallel AI tasks](https://lab.jackyhuangmd.com/posts/codex-multi-task-collaboration/) — handoff & scope boundaries
 
-## How I build
+---
 
-- **Clinical context first** — start from a real workflow, not a generic AI demo.
-- **Evidence you can inspect** — make rules, sources, and uncertainty visible.
-- **Bounded automation** — use AI where it helps, with explicit human checkpoints.
-- **Privacy by design** — keep sensitive clinical and research material out of public code.
-
-Most production repositories remain private because they support active
-clinical, research, or deployment workflows. Public repositories here are
-selected demonstrations, not a complete inventory of my work.
+<sub>Most active clinical, research, and deployment repositories remain private; public repositories here are selected tools and demonstrations.</sub>
